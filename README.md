@@ -1,6 +1,6 @@
 <h1>Hi, I'm Sibiri! 
 
-<h2>👨‍💻 Cybersecurity Projects:</h2>
+<h2>👨‍💻 Cybersecurity Certifications:</h2>
   
 <h7>Certifications:<h7>
 - [Google cybersecurity professional certificate](https://www.credly.com/badges/4cc48c32-6df4-46b3-8f35-d77a5bcf173b/public_url)
@@ -8,9 +8,9 @@
 
 - [CompTIA Security+ certification](https://www.credly.com/badges/aefcadcd-7216-45f0-b9e8-dce96c026f40/public_url)
 
-
-
-- [Nessus Essentials Home Lab](https://www.youtube.com/watch?v=a83ASGn_V_s)
+<h2>👨‍💻 Cybersecurity Projects:</h2>
+Microsoft Sentinel SIEM — Home Lab
+github.com/cee4gh/sentinel-home-lab
 
 
 <h2> 🤳 Connect with me:</h2>(www.linkedin.com/in/sibiri-yakubu-485b6b27)
