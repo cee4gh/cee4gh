@@ -6,8 +6,7 @@
 - [Google cybersecurity professional certificate](https://www.credly.com/badges/4cc48c32-6df4-46b3-8f35-d77a5bcf173b/public_url)
 - [ISC2 - Certified in Cybersecurity (cc)](https://www.credly.com/badges/b0fe0212-0bbb-4692-a5b8-625d918a562b/linked_in_profile)
 
-- [CompTIA Security+ certification](<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="aefcadcd-7216-45f0-b9e8-dce96c026f40" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>)
-
+- [CompTIA Security+ certification](https://www.credly.com/badges/aefcadcd-7216-45f0-b9e8-dce96c026f40/public_url)
 
 
 
