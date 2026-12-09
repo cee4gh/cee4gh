@@ -11,6 +11,10 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 https://l.meta.ai/?u=https%3A%2F%2Fgithub.com%2Fcee4gh%2Fsentinel-home-lab&h=AUDcGtKbzwfXScDDcu3tCZepPJPM5FM_UdYaV7L2BY5Vztyy-8tWNJbgQAynrOnmjPemjIoHJpo8rNbgOr0BsoTrL8xElfIGy0fGgS3vNtQCmEhLiKVtgQ
 
+https://l.meta.ai/?u=https%3A%2F%2Fgithub.com%2Fcee4gh%2FNessus-vulnerability-scanning&h=AUDcGtKbzwfXScDDcu3tCZepPJPM5FM_UdYaV7L2BY5Vztyy-8tWNJbgQAynrOnmjPemjIoHJpo8rNbgOr0BsoTrL8xElfIGy0fGgS3vNtQCmEhLiKVtgQ
+
+https://l.meta.ai/?u=https%3A%2F%2Fgithub.com%2Fcee4gh%2Factive-directory-home-lab&h=AUDcGtKbzwfXScDDcu3tCZepPJPM5FM_UdYaV7L2BY5Vztyy-8tWNJbgQAynrOnmjPemjIoHJpo8rNbgOr0BsoTrL8xElfIGy0fGgS3vNtQCmEhLiKVtgQ
+
 <h2> 🤳 Connect with me:</h2>(www.linkedin.com/in/sibiri-yakubu-485b6b27)
 
 [<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
