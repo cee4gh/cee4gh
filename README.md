@@ -9,7 +9,14 @@
 - [CompTIA Security+ certification](https://www.credly.com/badges/aefcadcd-7216-45f0-b9e8-dce96c026f40/public_url)
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
+Microsoft Sentinel SIEM — Home Lab
+github.com/cee4gh/sentinel-home-lab
+
+Nessus Vulnerability Scanning — Home Lab
+github.com/cee4gh/Nessus-vulnerability-scanning
+
 Active Directory — Home Lab
+github.com/cee4gh/active-directory-home-lab
 
 <h2> 🤳 Connect with me:</h2>(www.linkedin.com/in/sibiri-yakubu-485b6b27)
 
