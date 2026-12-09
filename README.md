@@ -2,8 +2,6 @@
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
   
-- [Nessus Essentials Home Lab](https://www.youtube.com/watch?v=a83ASGn_V_s)
-    
 <h7>Certifications:<h7>
 - [Google cybersecurity professional certificate](https://www.credly.com/badges/4cc48c32-6df4-46b3-8f35-d77a5bcf173b/public_url)
 - [ISC2 - Certified in Cybersecurity (cc)](https://www.credly.com/badges/b0fe0212-0bbb-4692-a5b8-625d918a562b/linked_in_profile)
