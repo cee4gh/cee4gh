@@ -9,7 +9,7 @@
 - [CompTIA Security+ certification](https://www.credly.com/badges/aefcadcd-7216-45f0-b9e8-dce96c026f40/public_url)
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
-- [Microsoft Sentinel SIEM — Home Lab](github.com/cee4gh/sentinel-home-lab)
+https://l.meta.ai/?u=https%3A%2F%2Fgithub.com%2Fcee4gh%2Factive-directory-home-lab&h=AUDcGtKbzwfXScDDcu3tCZepPJPM5FM_UdYaV7L2BY5Vztyy-8tWNJbgQAynrOnmjPemjIoHJpo8rNbgOr0BsoTrL8xElfIGy0fGgS3vNtQCmEhLiKVtgQ
 
 
 <h2> 🤳 Connect with me:</h2>(www.linkedin.com/in/sibiri-yakubu-485b6b27)
